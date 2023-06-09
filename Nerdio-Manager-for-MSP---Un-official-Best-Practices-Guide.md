@@ -74,4 +74,6 @@ Excludes Microsoft Teams cache from roaming with FSLogix reduces profile bloat a
 `</Excludes>`
 `</FrxProfileFolderRedirection>`
 
-# CUSTOMER LAYER
+### Adding Global Views
+
+![image](https://github.com/tonycaidotcom/nmm/assets/66525049/e4ffc514-d96f-451e-9428-2223a371c050)
