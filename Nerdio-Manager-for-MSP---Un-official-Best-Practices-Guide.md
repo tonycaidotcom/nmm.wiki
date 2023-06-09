@@ -55,20 +55,20 @@ Redirections
 
 Excludes Microsoft Teams cache from roaming with FSLogix reduces profile bloat and improves performance.
 
-> <?xml version="1.0" encoding="UTF-8"?><FrxProfileFolderRedirection>
-> <Excludes>
-> <Exclude Copy="0">AppData\Local\SquirrelTemp</Exclude>
-> <Exclude Copy="0">AppData\Local\Microsoft\Teams\Current\Locales</Exclude>
-> <Exclude Copy="0">AppData\Local\Microsoft\Teams\Packages\SquirrelTemp</Exclude>
-> <Exclude Copy="0">AppData\Local\Microsoft\Teams\current\resources\locales</Exclude>
-> <Exclude Copy="0">AppData\Local\Microsoft\Teams\Current\Locales</Exclude>
-> <Exclude Copy="0">AppData\Roaming\Microsoft\Teams\Service Worker\CacheStorage</Exclude>
-> <Exclude Copy="0">AppData\Roaming\Microsoft\Teams\Application Cache</Exclude>
-> <Exclude Copy="0">AppData\Roaming\Microsoft\Teams\Cache</Exclude>
-> <Exclude Copy="0">AppData\Roaming\Microsoft Teams\Logs</Exclude>
-> <Exclude Copy="0">AppData\Roaming\Microsoft\Teams\media-stack</Exclude>
-> </Excludes>
-> </FrxProfileFolderRedirection>
+`<?xml version="1.0" encoding="UTF-8"?><FrxProfileFolderRedirection>`
+`<Excludes>`
+`<Exclude Copy="0">AppData\Local\SquirrelTemp</Exclude>`
+`<Exclude Copy="0">AppData\Local\Microsoft\Teams\Current\Locales</Exclude>`
+`<Exclude Copy="0">AppData\Local\Microsoft\Teams\Packages\SquirrelTemp</Exclude>`
+`<Exclude Copy="0">AppData\Local\Microsoft\Teams\current\resources\locales</Exclude>`
+`<Exclude Copy="0">AppData\Local\Microsoft\Teams\Current\Locales</Exclude>`
+`<Exclude Copy="0">AppData\Roaming\Microsoft\Teams\Service Worker\CacheStorage</Exclude>`
+`<Exclude Copy="0">AppData\Roaming\Microsoft\Teams\Application Cache</Exclude>`
+`<Exclude Copy="0">AppData\Roaming\Microsoft\Teams\Cache</Exclude>`
+`<Exclude Copy="0">AppData\Roaming\Microsoft Teams\Logs</Exclude>`
+`<Exclude Copy="0">AppData\Roaming\Microsoft\Teams\media-stack</Exclude>`
+`</Excludes>`
+`</FrxProfileFolderRedirection>`
 
 
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/78f24254-6901-454c-a844-36820fb88fd0)
