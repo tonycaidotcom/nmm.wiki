@@ -7,7 +7,7 @@ Welcome to the Nerdio Manager for MSP - Un-official Best Practices Guide. I will
 Select your company colors and upload your logo, change your application name.
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/94249bef-e2b2-43b9-9df0-86898bf6c345)
 
-Add Global FSLogix Profiles Storage
+### Add Global FSLogix Profiles Storage
 
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/66879905-f407-4ee9-9c2b-c8769ceca451)
 
@@ -55,7 +55,7 @@ These options are for Azure AD Join and using Azure Files Premium
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/78f24254-6901-454c-a844-36820fb88fd0)
 
 
-Redirections
+### Redirections
 
 Excludes Microsoft Teams cache from roaming with FSLogix reduces profile bloat and improves performance.
 
