@@ -45,11 +45,15 @@ These options are for Azure AD Join and using Azure Files Premium
 
 > "FlipFlopProfileDirectoryName"=dword:1
 
-> "AccessNetworkAsComputerObject"=dword:1
+> **"AccessNetworkAsComputerObject"=dword:1**
 
 > "SizeinMBs"=dword:30000
 
 > "IsDynamic"=dword:1
+
+
+![image](https://github.com/tonycaidotcom/nmm/assets/66525049/78f24254-6901-454c-a844-36820fb88fd0)
+
 
 Redirections
 
@@ -69,9 +73,5 @@ Excludes Microsoft Teams cache from roaming with FSLogix reduces profile bloat a
 `<Exclude Copy="0">AppData\Roaming\Microsoft\Teams\media-stack</Exclude>`
 `</Excludes>`
 `</FrxProfileFolderRedirection>`
-
-
-![image](https://github.com/tonycaidotcom/nmm/assets/66525049/78f24254-6901-454c-a844-36820fb88fd0)
-
 
 # CUSTOMER LAYER
