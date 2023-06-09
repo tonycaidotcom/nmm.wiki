@@ -76,4 +76,6 @@ Excludes Microsoft Teams cache from roaming with FSLogix reduces profile bloat a
 
 ### Adding Global Views
 
+Global Views are a great way to see status of things across multiple customers in a single dashboard. For example, you can create a view that looks only at failed backups across all your customers or have another view that looks at non-compliant Intune devices.
+
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/e4ffc514-d96f-451e-9428-2223a371c050)
