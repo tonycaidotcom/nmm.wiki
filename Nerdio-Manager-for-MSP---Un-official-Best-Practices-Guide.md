@@ -3,9 +3,7 @@ Welcome to the Nerdio Manager for MSP - Un-official Best Practices Guide. I will
 # MSP LAYER
 ### Global FSLogix Profiles
 `"DeleteLocalProfileWhenVHDShouldApply"=dword:1
-
 "PreventLoginWithFailure"=dword:1
-
 "PreventLoginWithTempProfile"=dword:1
 "VolumeType"=string:"vhdx"
 "FlipFlopProfileDirectoryName"=dword:1
