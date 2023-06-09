@@ -1,6 +1,12 @@
 Welcome to the Nerdio Manager for MSP - Un-official Best Practices Guide. I will take you through step by step through setting up an AVD environment using Nerdio Manager for MSP and at each step, I will show you all the options to consider.
 
 # MSP LAYER
+
+### Whitelabel
+
+![image](https://github.com/tonycaidotcom/nmm/assets/66525049/94249bef-e2b2-43b9-9df0-86898bf6c345)
+
+
 ### Global FSLogix Profiles
 
 These are the options I use for a problem free FSLogix configuration (VM DC and AADDS Only)
