@@ -51,5 +51,7 @@ These options are for Azure AD Join and using Azure Files Premium
 
 > "IsDynamic"=dword:1
 
+![image](https://github.com/tonycaidotcom/nmm/assets/66525049/78f24254-6901-454c-a844-36820fb88fd0)
+
 
 # CUSTOMER LAYER
