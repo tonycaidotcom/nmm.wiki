@@ -2,8 +2,9 @@ Welcome to the Nerdio Manager for MSP - Un-official Best Practices Guide. I will
 
 # MSP LAYER
 
-### Whitelabel
+### Whitelabel Nerdio Manager
 
+Select your company colors and upload your logo, change your application name.
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/94249bef-e2b2-43b9-9df0-86898bf6c345)
 
 
