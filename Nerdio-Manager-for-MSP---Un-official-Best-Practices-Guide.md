@@ -30,6 +30,9 @@ These are the options I use for a problem free FSLogix configuration (VM DC and 
 > "IsDynamic"=dword:1
 
 
+![image](https://github.com/tonycaidotcom/nmm/assets/66525049/5a467881-8b89-4c15-852e-ca2ae917dd6e)
+
+
 These options are for Azure AD Join and using Azure Files Premium
 
 > "DeleteLocalProfileWhenVHDShouldApply"=dword:1
