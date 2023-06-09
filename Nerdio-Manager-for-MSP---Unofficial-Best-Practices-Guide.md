@@ -82,4 +82,6 @@ Global Views are a great way to see status of things across multiple customers i
 
 ### Enabling Notifications
 
+Notifications allows the MSP to create conditions for when if met, an email can get sent out to a support email address to automatically open a ticket.
+
 ![image](https://github.com/tonycaidotcom/nmm/assets/66525049/bc9747a6-d4f0-4caa-87b5-b27fc92e658d)
